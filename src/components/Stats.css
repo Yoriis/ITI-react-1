@@ -1,0 +1,25 @@
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background-color: white;
+  border-radius: 20px;
+  width: 80%;
+  margin: 40px auto;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.stat-box {
+  text-align: center;
+}
+
+.stat-box h3 {
+  font-size: 28px;
+  margin-bottom: 5px;
+  color: #7b3fe4;
+}
+
+.stat-box p {
+  font-size: 16px;
+  color: #444;
+}
